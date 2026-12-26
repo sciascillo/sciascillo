@@ -1,0 +1,33 @@
+<div align="center">
+
+# Pointless experimental GitHub
+
+### sciascillo
+
+Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro. è il mio passatempo, nulla di troppo serio
+
+*Totally useless, unintuitive projects that work whenever they feel like it. It's my hobby, nothing too serious.*
+
+### 🏠 [sciascillo.github.io](https://sciascillo.github.io/)
+
+</div>
+
+---
+
+## Progetti / Projects
+
+| Progetto | Cos'è / What it is | Prova / Try it |
+|---|---|---|
+| 🥐 **[Bari Survivors](https://github.com/sciascillo/bari-survivors)** | Roguelike arcade ambientato a Bari la mattina della Vigilia: panzerotti, olive e la Ma' Dama. *An arcade roguelike set in Bari on Christmas Eve morning.* | [▶ Gioca ora / Play now](https://sciascillo.github.io/bari-survivors/) |
+| 🦪 **[Cozze Slug](https://github.com/sciascillo/cozze-slug)** | Run-and-gun barese in pre-alfa: giocabile, con meno bug della v0.3. *An arcade-style run-and-gun from Bari, in pre-alpha.* | [▶ Gioca ora / Play now](https://sciascillo.github.io/cozze-slug/) |
+| 🎵 **[IMVU-Live-Music](https://github.com/sciascillo/IMVU-Live-Music)** | Console gratuita per la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua. *A free music console for IMVU rooms.* | [▶ Apri la console / Open](https://sciascillo.github.io/IMVU-Live-Music/) |
+| 🌀 **[Misuratore di divergenza](https://github.com/sciascillo/Misuratore-di-divergenza-)** | Misuratore di divergenza in stile Steins;Gate, con Amadeus. *A Steins;Gate-style divergence meter, with Amadeus.* | [▶ Prova ora / Try it](https://sciascillo.github.io/Misuratore-di-divergenza-/) |
+
+---
+
+<div align="center">
+
+Fatto a Bari, con troppa caffeina e poche ore di sonno.
+*Made in Bari, with too much caffeine and too little sleep.*
+
+</div>
