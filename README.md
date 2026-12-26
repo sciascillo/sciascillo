@@ -23,6 +23,7 @@ Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro
 | 🎵 **[IMVU-Live-Music](https://github.com/sciascillo/IMVU-Live-Music)** | Console gratuita per la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua. In pausa. *A free music console for IMVU rooms. On hold.* | [▶ Apri la console / Open](https://sciascillo.github.io/IMVU-Live-Music/) |
 | 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** | TaeRoomBot: bot di stanza IMVU per musica, moderazione della chat e presenza in room. Prototipo in pausa. *An IMVU room bot for music, chat moderation and presence. Prototype on hold.* | [▶ Vedi il progetto / View](https://github.com/sciascillo/IMVU-Room-Bot) |
 | 🌀 **[Misuratore di divergenza](https://github.com/sciascillo/Misuratore-di-divergenza-)** | Misuratore di divergenza in stile Steins;Gate, con Amadeus. *A Steins;Gate-style divergence meter, with Amadeus.* | [▶ Prova ora / Try it](https://sciascillo.github.io/Misuratore-di-divergenza-/) |
+| 🗄️ **[Muse Avatar Database](https://github.com/sciascillo/muse-avatar-database)** | Database di avatar per Muse (muse.ai): immagine, animazioni e script di carattere scaricabili. Prima scheda: Tae. *An avatar database for Muse: downloadable image, animations and character scripts.* | [▶ Apri il database / Open](https://sciascillo.github.io/muse-avatar-database/) |
 
 ---
 
