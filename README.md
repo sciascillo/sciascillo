@@ -28,6 +28,7 @@ Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro
 | 💊 **[Muse Token Widget](https://github.com/sciascillo/muse-token-widget)** | Percentuale di utilizzo dei token gratuiti di Muse, installabile nel proprio Muse con un click. *Your Muse free-token usage percentage, installable into your own Muse with one click.* | [▶ Installa / Install](https://sciascillo.github.io/muse-token-widget/) |
 | 🎵 **[IMVU-Live-Music](https://github.com/sciascillo/IMVU-Live-Music)** | Console gratuita per la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua. In pausa. *A free music console for IMVU rooms. On hold.* | [▶ Apri la console / Open](https://sciascillo.github.io/IMVU-Live-Music/) |
 | 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** | TaeRoomBot: bot di stanza IMVU per musica, moderazione della chat e presenza in room. Prototipo in pausa. *An IMVU room bot for music, chat moderation and presence. Prototype on hold.* | [▶ Vedi il progetto / View](https://github.com/sciascillo/IMVU-Room-Bot) |
+| 🎧 **[Github Repo Music Player](https://github.com/sciascillo/github-repo-music-player)** | Player che scandisce le tue repository GitHub e riproduce online gli mp3 che contengono. *A player that scans your GitHub repositories and streams the mp3 files inside them.* | [▶ Ascolta / Listen](https://sciascillo.github.io/github-repo-music-player/) |
 
 ---
 
