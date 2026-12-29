@@ -18,7 +18,7 @@ Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro
 
 | Progetto | Cos'è / What it is | Prova / Try it |
 |---|---|---|
-| 🥊 **[Akiba Brawlers Classic](https://github.com/sciascillo/akiba-brawlers)** | Picchiaduro 2D ad Akihabara, Tokyo: sciascillo, Bass e Zechs a pugni, calci e speciali tra i neon. *A 2D fighting game in Akihabara, Tokyo.* | [▶ Gioca ora / Play now](https://sciascillo.github.io/akiba-brawlers/) |
+| 🥊 **[Akiba Brawlers Classic](https://github.com/sciascillo/akiba-brawlers)** | Picchiaduro 2D ad Akihabara, Tokyo: sciascillo, Bass e Zechs a pugni, calci e speciali tra i neon. *A 2D fighting game in Akihabara, Tokyo.* | [▶ Gioca ora / Play now](https://sciascillo.github.io/akiba-brawlers-classic/) |
 | 🥊 **[Akiba Brawlers Alpha](https://github.com/sciascillo/akiba-brawlers-alpha)** | Versione Alpha in Phaser 3, non giocabile - Pre-Alpha. *Alpha version in Phaser 3, not playable - Pre-Alpha.* | [▶ Vedi il progetto / View](https://sciascillo.github.io/akiba-brawlers-alpha/) |
 | 🥐 **[Bari Survivors](https://github.com/sciascillo/bari-survivors)** | Roguelike arcade ambientato a Bari la mattina della Vigilia: panzerotti, olive e la Ma' Dama. *An arcade roguelike set in Bari on Christmas Eve morning.* | [▶ Gioca ora / Play now](https://sciascillo.github.io/bari-survivors/) |
 | 🦪 **[Cozze Slug](https://github.com/sciascillo/cozze-slug)** | Run-and-gun barese in pre-alfa: giocabile, con meno bug della v0.3. *An arcade-style run-and-gun from Bari, in pre-alpha.* | [▶ Gioca ora / Play now](https://sciascillo.github.io/cozze-slug/) |
