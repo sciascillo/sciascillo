@@ -10,6 +10,8 @@ Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro
 
 ### 🏠 [sciascillo.github.io](https://sciascillo.github.io/)
 
+<a href="https://buymeacoffee.com/sciascillo" target="_blank" rel="noopener"><img src="https://img.shields.io/badge/%F0%9F%A5%9F_Buy_me_a_Panzerotto-F5C542?style=for-the-badge" alt="🥟 Buy me a Panzerotto"></a>
+
 </div>
 
 ---
@@ -27,6 +29,8 @@ Progetti totalmente inutili e poco intuitivi che funzionano quando vogliono loro
 | <img src="https://raw.githubusercontent.com/ThryviaSolutions/nutripath/main/logo.png" alt="NutriPath" width="90"> **[NutriPath DEMO](https://github.com/ThryviaSolutions/nutripath)** | Piattaforma di coaching e clinica nutrizionale: clienti, piani alimentari con alternative, misurazioni corporee, agenda, report e fatture locali. Demo web senza login; installabile Windows con account. *A nutrition coaching and clinical platform: clients, meal plans with alternatives, body measurements, calendar, reports and local invoices. Web demo, no login; installable Windows version with account.* | [▶ Prova la DEMO / Try the DEMO](https://thryviasolutions.github.io/nutripath/) |
 | 🎵 **[IMVU-Live-Music](https://github.com/sciascillo/IMVU-Live-Music)** | Console gratuita per la musica nelle stanze IMVU: coda YouTube, playlist Spotify di riferimento e script Lua. In pausa. *A free music console for IMVU rooms. On hold.* | [▶ Apri la console / Open](https://sciascillo.github.io/IMVU-Live-Music/) |
 | 💊 **[IMVU-Room-Bot](https://github.com/sciascillo/IMVU-Room-Bot)** | TaeRoomBot: bot di stanza IMVU per musica, moderazione della chat e presenza in room. Prototipo in pausa. *An IMVU room bot for music, chat moderation and presence. Prototype on hold.* | [▶ Vedi il progetto / View](https://github.com/sciascillo/IMVU-Room-Bot) |
+| 🎧 **[Github Repo Music Player](https://github.com/sciascillo/github-repo-music-player)** | Player per ascoltare online gli album di My Music da GitHub. *Listen online to the My Music albums from GitHub.* | [▶ Prova ora / Try it](https://sciascillo.github.io/github-repo-music-player/) |
+| 🫙 **[My Jar Generator](https://github.com/sciascillo/my-jar-generator)** | Componi board di vasetti da riempire fino a strabordare, con export immagine/video. *Build fillable jar boards with image/video export.* | [▶ Prova ora / Try it](https://sciascillo.github.io/my-jar-generator/) |
 
 ---
 
